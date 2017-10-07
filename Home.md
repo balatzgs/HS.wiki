@@ -14,7 +14,7 @@
 
 ## Rules
 
-# Best of Three (3 Games - 2 wins)
+### Best of Three (3 Games/2 wins)
 
 The Contestants contact each other, ban a class/deck on each side and proceed to
 the games. Each Deck can only be used once.
