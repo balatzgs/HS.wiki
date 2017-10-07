@@ -1,11 +1,9 @@
 # DA REAL HEARTHSTONE TOORNAMENT
 
-![Image][[https://github.com/balatzgs/HS/blob/master/misc/logo.png]]
+[[https://github.com/balatzgs/HS/blob/master/misc/logo.png]]
 
 ## Contestants :
--Simos
--Kostakis
--Raptis
+-Simos -Kostakis -Raptis
 -Big Kera
 -Savvas
 -Xristos
