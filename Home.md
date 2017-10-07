@@ -2,7 +2,7 @@
 
 ![Image][[https://github.com/balatzgs/HS/blob/master/misc/logo.png]]
 
-##Contestants :
+## Contestants :
 -Simos
 -Kostakis
 -Raptis
@@ -12,9 +12,9 @@
 -3aderfos
 -Juergen
 
-##Rules
+## Rules
 
-#Best of Three (3 Games - 2 wins)
+# Best of Three (3 Games - 2 wins)
 
 The Contestants contact each other, ban a class/deck on each side and proceed to
 the games. Each Deck can only be used once.
@@ -24,3 +24,4 @@ the games. Each Deck can only be used once.
 After the Group Stage a Bracket Challenge will be generated depending on the standings
 in each group. In case of a tie there will be a showdown for the final adjustment
 in this stage.
+‚
