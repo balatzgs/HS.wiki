@@ -32,3 +32,6 @@ After the Group Stage a Bracket Challenge will be generated depending on the sta
 in each group.  
 >In case of a tie there will be a showdown for the final adjustment
 in this stage.
+
+## Decks
+<https://github.com/balatzgs/HS/tree/master/Decks>.
