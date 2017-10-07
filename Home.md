@@ -45,4 +45,4 @@ in this stage.
 <https://github.com/balatzgs/HS/tree/master/Decks>.
 
 ## Contact Person
-PM the GM @ <https://www.facebook.com/balatzis>
+PM the Innkeeper @ <https://www.facebook.com/balatzis>
