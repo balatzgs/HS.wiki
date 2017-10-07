@@ -1,6 +1,8 @@
 # DA REAL HEARTHSTONE TOORNAMENT
 
+
 [[https://github.com/balatzgs/HS/blob/master/misc/logo.png]]
+
 
 ## Contestants :
 * Simos
@@ -11,6 +13,7 @@
 * Xristos
 * 3aderfos
 * Juergen
+
 
 ## Rules
 
@@ -26,6 +29,7 @@ the games. Each Deck can only be used (win) once.
 > Paladin vs Warlock.  
 > Paladin wins, must retire for this round.
 
+
 ## Standings
 
 After the Group Stage a Bracket Challenge will be generated depending on the standings
@@ -33,5 +37,12 @@ in each group.
 >In case of a tie there will be a showdown for the final adjustment
 in this stage.
 
+
+## Group Stage (Round Robin Mode)
+[[https://github.com/balatzgs/HS/blob/master/Toornament/Group%20Stage/GP%20Stage.png]]
+
 ## Decks
 <https://github.com/balatzgs/HS/tree/master/Decks>.
+
+## Contact Person
+PM the GM @ <https://www.facebook.com/balatzis>
