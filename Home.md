@@ -3,9 +3,9 @@
 [[https://github.com/balatzgs/HS/blob/master/misc/logo.png]]
 
 ## Contestants :
-+Simos
-+Kostakis
-+Raptis-Big Kera-Savvas-Xristos-3aderfos-Juergen
+*Simos
+*Kostakis
+*Raptis-Big Kera-Savvas-Xristos-3aderfos-Juergen
 
 ## Rules
 
