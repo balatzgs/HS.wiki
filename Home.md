@@ -5,7 +5,12 @@
 ## Contestants :
 * Simos
 * Kostakis
-* Raptis-Big Kera-Savvas-Xristos-3aderfos-Juergen
+* Raptis 
+* Big Kera
+* Savvas
+* Xristos
+* 3aderfos
+* Juergen
 
 ## Rules
 
