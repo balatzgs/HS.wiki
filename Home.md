@@ -41,6 +41,12 @@ in this stage.
 ## Group Stage (Round Robin Mode)
 [[https://github.com/balatzgs/HS/blob/master/Toornament/Group%20Stage/GP%20Stage.png]]
 
+
+## Brackets (K.O. Mode)
+[[https://github.com/balatzgs/HS/blob/master/Toornament/Brackets/br1.png]]
+
+
+
 ## Decks
 <https://github.com/balatzgs/HS/tree/master/Decks>.
 
