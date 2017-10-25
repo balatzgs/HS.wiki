@@ -1,7 +1,7 @@
-# DA REAL HEARTHSTONE TOORNAMENT
+# HEARTHSTONE MARATHONE 2 THE THRONE
 
 
-[[https://github.com/balatzgs/HS/blob/master/misc/logo.png]]
+[[https://github.com/balatzgs/HS/blob/master/Toornament/hst2.png]]
 
 
 ## Contestants :
