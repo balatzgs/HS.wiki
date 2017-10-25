@@ -46,9 +46,12 @@ in this stage.
 [[https://github.com/balatzgs/HS/blob/master/Toornament/Brackets/br1.png]]
 
 
-
 ## Decks
 <https://github.com/balatzgs/HS/tree/master/Decks>.
+
+
+## Champion
+[[https://github.com/balatzgs/HS/blob/master/Toornament/Brackets/champ1.jpg]]
 
 ## Contact Person
 PM the Innkeeper @ <https://www.facebook.com/balatzis>
