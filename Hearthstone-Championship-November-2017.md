@@ -37,6 +37,10 @@ Each win counts as one point. There is a minimum of 3 Points per Match (3-0 clea
 and a maximum of 5 Points (3-2 Victory/Loss). 
 >In case of a tie person with the most wins moves upwards, in a three tie there will be a showdown for the final adjustment.
 
+| Contestant.   | Points        |
+| ------------- | ------------- |
+| Juergen  | 0  |
+| Kostakis  | 0 |
 
 ## Tools etc.
 There are no external tools and trackers allowed, also no help from 3rd person. Its a one on one battle folks!
