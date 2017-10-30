@@ -44,7 +44,7 @@ and a maximum of 5 Points (3-2 Victory/Loss).
 | 3  | Raptis  | 0  |
 | 4  | Savvas  | 0 |
 | 5  | Foti  | 0  |
-| 6  | Xristakis  | 0 |
+| 6  | Xristakis  | 3 |
 | 7  | Simos | 0  |
 | 8  | Big Kera  | 3 |
 | 9  | 3a  | 0  |
