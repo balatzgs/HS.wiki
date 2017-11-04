@@ -39,10 +39,10 @@ and a maximum of 5 Points (3-2 Victory/Loss).
 
 | Placement   | Contestant   | Points        |
 | ------------- | ------------- | ------------- |
-| 1  | Juergen  | 5  |
+| 1  | Juergen  | 6  |
 | 2  | Kostakis  | 3 |
 | 3  | Raptis  | 0  |
-| 4  | Savvas  | 0 |
+| 4  | Savvas  | 3 |
 | 5  | Foti  | 0  |
 | 6  | Xristakis  | 4 |
 | 7  | Simos | 0  |
